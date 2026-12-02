@@ -1,0 +1,6 @@
+Model,CV Accuracy (mean),CV Std,Test Accuracy,Test F1 (macro)
+Random Forest,0.9943,0.0048,0.9955,0.9955
+XGBoost,0.9898,0.0023,0.9886,0.9886
+SVM,0.979,0.0103,0.9841,0.984
+Decision Tree,0.9852,0.0068,0.9795,0.9794
+Logistic Regression,0.9682,0.0066,0.9727,0.9725
